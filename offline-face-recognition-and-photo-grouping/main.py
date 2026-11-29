@@ -10,24 +10,24 @@ from PIL import Image, ImageTk
 from sklearn.cluster import DBSCAN
 from torchvision import transforms
 
-# Define upload and output folders
+
 UPLOAD_FOLDER = "uploads"
 OUTPUT_FOLDER = "grouped_faces_named"
 
-# DBSCAN hyperparameters
+
 DBSCAN_EPS = 0.4  # cosine distance threshold (= 1 - similarity)
 DBSCAN_MIN_SAMPLES = 1  # 1 allows single-image persons to form a cluster
 
-# Create directories if they don't exist
+
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 
-# Initialize device and models
+
 device = torch.device("cpu")
 mtcnn = MTCNN(keep_all=True, device=device)
 resnet = InceptionResnetV1(pretrained="vggface2").eval().to(device)
 
-# Define image transformation
+
 transform = transforms.Compose([transforms.Resize((160, 160)), transforms.ToTensor()])
 
 
@@ -76,7 +76,7 @@ def analyze_images():
     embeddings = []
     sources = []  # (filename, face_index, (x1, y1, x2, y2))
 
-    # Process each image in the upload folder
+   
     for filename in sorted(os.listdir(UPLOAD_FOLDER)):
         if not filename.lower().endswith((".jpg", ".jpeg", ".png")):
             continue
@@ -106,7 +106,7 @@ def analyze_images():
         print("No faces found.")
         return
 
-    # Perform clustering on the embeddings
+    
     clustering = DBSCAN(
         eps=DBSCAN_EPS, min_samples=DBSCAN_MIN_SAMPLES, metric="cosine"
     ).fit(embeddings)
@@ -114,15 +114,15 @@ def analyze_images():
 
     label_to_name = {}
 
-    # Save faces to respective folders based on clustering
+    
     for idx, label in enumerate(labels):
         filename, i, (x1, y1, x2, y2) = sources[idx]
 
-        # Reload face from disk instead of keeping all in memory
+        
         img = cv2.imread(os.path.join(UPLOAD_FOLDER, filename))
         face = img[y1:y2, x1:x2]
 
-        # Handle noise points from DBSCAN (label == -1)
+        
         if label == -1:
             person_name = f"unknown_{idx}"
         else:
