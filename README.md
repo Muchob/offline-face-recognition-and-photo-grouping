@@ -11,17 +11,21 @@
 
 ## 1. Overview
 
-This project explores the use of artificial intelligence and computer vision to automatically detect, recognise and group faces appearing across a collection of photographs.
 
-The original implementation is an offline desktop application that uses deep facial representations and unsupervised clustering to organise photographs containing the same individuals.
+This project explores the use of artificial intelligence and computer vision to detect faces and automatically group photographs containing visually similar facial representations.
 
-The project is being extended into a research-oriented investigation of three related challenges:
+The original implementation is an offline desktop application that combines MTCNN face detection, FaceNet-based facial embeddings and DBSCAN clustering.
+
+After clustering, the application allows users to assign names to the resulting groups. It does not independently establish or verify the real-world identity of individuals.
+
+The project is being developed into a research-oriented investigation of three related challenges:
 
 1. Adaptive unsupervised clustering of facial representations.
-2. Robustness of face recognition under varying image conditions.
+2. Robustness of face grouping under varying image conditions.
 3. Computational efficiency and privacy-preserving offline processing.
 
 The long-term objective is to investigate methods that make automated photo grouping more reliable, adaptable and computationally accessible without depending on cloud-based recognition services.
+
 
 ## 2. Research Motivation
 
@@ -41,22 +45,38 @@ How can offline face-recognition and photo-grouping systems improve their cluste
 
 ## 4. Research Objectives
 
-The proposed research has four objectives:
 
-- Investigate the reliability of deep facial embeddings under varying image conditions.
-- Evaluate adaptive clustering approaches for unsupervised face grouping.
-- Investigate computational techniques for efficient offline processing.
-- Develop and evaluate an integrated photo-grouping prototype.
+## 4. Research Objectives
+
+### General Objective
+
+To develop and experimentally evaluate an adaptive and robust offline face grouping approach that considers photographic variations and computational efficiency.
+
+### Specific Objectives
+
+1. Establish a reproducible baseline using the existing MTCNN, FaceNet and DBSCAN implementation.
+2. Investigate the effects of photographic variations on face detection, embedding quality and clustering performance.
+3. Design and implement an adaptive clustering approach for offline face grouping.
+4. Investigate quality-aware processing strategies to improve grouping reliability.
+5. Evaluate the proposed approach against the baseline using recognition, clustering and computational performance metrics.
+6. Assess the feasibility of privacy-preserving local processing.
+
 
 ## 5. Research Questions
 
-**RQ1:** How do variations in lighting, pose, blur and image quality affect the reliability of facial embeddings?
 
-**RQ2:** Can adaptive clustering strategies improve grouping performance compared with fixed clustering parameters?
+## 5. Research Questions
 
-**RQ3:** What trade-offs exist between clustering accuracy, processing time and memory consumption?
+**RQ1:** How do variations in lighting, pose, blur, resolution and occlusion affect face embedding quality and clustering performance?
 
-**RQ4:** Can the proposed system maintain its functionality while operating entirely offline?
+**RQ2:** Can adaptive clustering improve identity grouping compared with fixed-parameter DBSCAN?
+
+**RQ3:** Can image-quality information be incorporated into the grouping process to improve robustness?
+
+**RQ4:** What trade-offs exist between grouping accuracy, computational cost and memory consumption in offline processing?
+
+**RQ5:** How effectively can the proposed approach operate without transmitting facial images to external services?
+
 
 ## 6. Existing Implementation
 
@@ -82,6 +102,24 @@ The initial application uses the following technologies:
 6. Allow the user to associate names with discovered groups.
 
 The original implementation uses a DBSCAN configuration with an epsilon of 0.4 and a minimum sample count of 1.
+
+### Baseline configuration
+
+| Parameter | Value |
+|---|---|
+| Processing device | CPU |
+| Face detector | MTCNN |
+| Embedding model | InceptionResnetV1 |
+| Pretrained weights | VGGFace2 |
+| Embedding dimension | 512 |
+| Input face size | 160 × 160 |
+| Clustering algorithm | DBSCAN |
+| Distance metric | Cosine |
+| Epsilon | 0.4 |
+| Minimum samples | 1 |
+
+The baseline configuration reflects the existing source code. These parameters have not yet been established as optimal through experimentation.
+
 
 These settings constitute the initial experimental baseline, not an established optimal configuration.
 
@@ -165,32 +203,89 @@ Metric selection will depend on the availability of suitable labelled evaluation
 
 ## 10. Project Status
 
+
+## 10. Project Status
+
 | Component | Status |
 |---|---|
 | Offline desktop application | Existing implementation |
 | MTCNN face detection | Existing implementation |
 | FaceNet embeddings | Existing implementation |
 | DBSCAN clustering | Existing implementation |
-| Research documentation | In progress |
+| Baseline documentation | Completed |
+| Research problem statement | Drafted |
+| Research questions and objectives | Drafted |
+| Research methodology | Drafted |
+| Experimental design | Drafted |
+| Literature review | Framework prepared; review pending |
 | Baseline benchmarking | Planned |
-| Adaptive clustering experiments | Planned |
+| Adaptive clustering | Proposed; not implemented |
+| Quality-aware processing | Proposed; not implemented |
 | Robustness experiments | Planned |
 | Efficiency experiments | Planned |
 | Integrated research evaluation | Planned |
+
+### Current Research Stage
+
+The repository is being reorganised into a structured AI research project.
+
+The original application is retained as the starting implementation. Proposed research extensions remain under investigation and have not yet been experimentally validated.
+
+No claims of improved accuracy, robustness or computational efficiency are made at this stage.
+
 
 The proposed research extensions should not be interpreted as completed or experimentally validated features.
 
 ## 11. Repository Structure
 
+
+## 11. Repository Structure
+
 ```text
-src/          Application and research implementation
-research/     Research questions and methodology
-experiments/  Reproducible experiments
-notebooks/    Exploratory analysis and evaluation
-results/      Experimental outputs and visualisations
-tests/        Automated tests
-assets/       Screenshots and project illustrations
+offline-face-recognition-and-photo-grouping/
+│
+├── src/
+│   ├── detection/
+│   ├── embeddings/
+│   ├── clustering/
+│   ├── evaluation/
+│   └── application/
+│
+├── research/
+│   ├── problem-statement.md
+│   ├── research-questions.md
+│   ├── literature-review.md
+│   ├── methodology.md
+│   └── experimental-design.md
+│
+├── experiments/
+│   ├── baseline/
+│   ├── adaptive-clustering/
+│   ├── robustness/
+│   ├── efficiency/
+│   └── experiment-log.md
+│
+├── notebooks/
+│   ├── exploratory-analysis.ipynb
+│   └── evaluation.ipynb
+│
+├── results/
+│   ├── figures/
+│   ├── tables/
+│   └── reports/
+│
+├── tests/
+├── assets/
+│   └── screenshots/
+│
+├── main.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+├── .gitignore
+└── pyproject.toml
 ```
+
 
 ## 12. Installation
 
