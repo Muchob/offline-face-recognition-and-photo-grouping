@@ -1,0 +1,10 @@
+
+[project]
+name = "adaptive-offline-face-grouping"
+version = "0.1.0"
+description = "An offline face recognition and photo grouping research project."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
