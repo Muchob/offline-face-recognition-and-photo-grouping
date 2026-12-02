@@ -1,0 +1,28 @@
+project:
+  name: adaptive_offline_face_grouping
+  version: 0.1.0
+
+environment:
+  device: cpu
+  random_seed: 42
+
+face_detection:
+  method: mtcnn
+  keep_all_faces: true
+
+face_embeddings:
+  model: inception_resnet_v1
+  pretrained: vggface2
+  embedding_dimension: 512
+  image_size: 160
+
+clustering:
+  algorithm: dbscan
+  metric: cosine
+  eps: 0.4
+  min_samples: 1
+
+evaluation:
+  metrics:
+    - ARI
+    - NMI
