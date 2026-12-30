@@ -157,20 +157,23 @@ performance under different levels of synthetic embedding noise.
 - Total trials: 450
 
 ### Results
-
-All 15 parameter combinations produced:
-- Mean ARI: 1.0000
-- Standard deviation of ARI: 0.0000
-- Mean clusters: 3
-- Mean noise fraction: 0%
-- Perfect recovery: 100%
+| Noise | min_samples | Mean ARI | Perfect recovery | Outcome |
+|---:|---:|---:|---:|---|
+| 0.05 | 1–5 | 1.0000 | 100% | 3 clusters |
+| 0.10 | 1 | 0.0006 | 0% | 59.7 clusters on average |
+| 0.10 | 2 | 0.0006 | 0% | 99% of samples marked as outliers |
+| 0.10 | 3–5 | 0.0000 | 0% | All samples marked as outliers |
+| 0.15 | 1 | 0.0000 | 0% | 60 clusters |
+| 0.15 | 2–5 | 0.0000 | 0% | All samples marked as outliers |
 
 ### Interpretation
-Changing min_samples from 1 to 5 did not affect clustering
-performance under the tested synthetic conditions.
+At eps=0.4, changing min_samples from 1 to 5 did not recover the
+identities at higher noise. It mainly changed whether unmatched
+samples became single-sample clusters or outliers.
 
-The three synthetic identity groups remained sufficiently
-separated for all tested parameter settings.
+### Correction
+An earlier version added noise before the first normalization,
+which greatly weakened it. These results replace that version.
 
 ### Limitations
 - Synthetic embeddings were used, not actual FaceNet embeddings.
@@ -181,10 +184,9 @@ separated for all tested parameter settings.
   on real-world face clustering.
 
 ### Conclusion
-Under this controlled synthetic setup, DBSCAN achieved perfect
-clustering for every tested min_samples value. More challenging
-embedding distributions are required to evaluate the parameter's
-practical influence.
+No tested min_samples value compensated for noise of 0.10 or higher
+at eps=0.4. This does not show its effect at other eps values or on
+real face embeddings.
 
 
 ## E008 — Clustering Under Overlapping Identity Distributions
