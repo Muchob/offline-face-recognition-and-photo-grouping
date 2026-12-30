@@ -185,3 +185,59 @@ Under this controlled synthetic setup, DBSCAN achieved perfect
 clustering for every tested min_samples value. More challenging
 embedding distributions are required to evaluate the parameter's
 practical influence.
+
+
+## E008 — Clustering Under Overlapping Identity Distributions
+
+### Objective
+Compare DBSCAN, K-Means and Agglomerative clustering under
+progressively more difficult synthetic embedding distributions.
+
+### Experimental configuration
+- Synthetic identities: 3
+- Samples per identity: 20
+- Embedding dimensions: 128
+- Trials per separation level: 30
+- Separation levels: 0.75, 1.0, 1.5, 2.0
+- DBSCAN eps: 0.3, 0.4, 0.5, 0.6
+- DBSCAN min_samples: 2
+- DBSCAN distance metric: cosine
+- Embeddings: L2 normalized
+- K-Means clusters: 3
+- Agglomerative clusters: 3
+- Total datasets: 120
+- Total evaluations: 720
+
+### Results: Mean ARI
+
+| Separation | DBSCAN 0.3 | DBSCAN 0.4 | DBSCAN 0.5 | DBSCAN 0.6 | K-Means | Agglomerative |
+|---|---:|---:|---:|---:|---:|---:|
+| 0.75 | 0.0000 | 0.0000 | 0.0000 | 0.0025 | 0.9901 | 0.9255 |
+| 1.00 | 0.0000 | 0.0000 | 0.0009 | 0.0981 | 1.0000 | 0.9966 |
+| 1.50 | 0.0000 | 0.0058 | 0.7921 | 1.0000 | 1.0000 | 1.0000 |
+| 2.00 | 0.0102 | 0.9513 | 1.0000 | 1.0000 | 1.0000 | 1.0000 |
+
+### Interpretation
+DBSCAN performance was strongly influenced by identity separation
+and the selected eps parameter.
+
+K-Means and Agglomerative clustering performed strongly across
+the tested conditions. Both were given the true number of clusters,
+which is an important advantage over DBSCAN.
+
+### Limitations
+- All embeddings were synthetically generated.
+- Synthetic separation does not represent measured facial similarity.
+- Only three identities and one embedding-generation process were used.
+- K-Means and Agglomerative clustering were supplied with the
+  correct number of identities.
+- Results do not establish real-world face recognition performance.
+
+### Conclusion
+The experiment demonstrates the sensitivity of DBSCAN to
+embedding geometry and parameter selection under this synthetic
+setup. Evaluation with actual FaceNet embeddings is required.
+
+### Supporting files
+- results/E008_summary.csv
+- results/experimental_results.csv
