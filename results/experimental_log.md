@@ -136,3 +136,52 @@ The tested DBSCAN configuration consistently recovered all three synthetic ident
 - Parameter values were evaluated on the same simulated conditions used to generate the results; this is not an independent test of an adaptive selection method.
 
 **Conclusion:** E006 demonstrates that epsilon selection strongly influences clustering outcomes under simulated embedding noise. Further work should investigate principled parameter selection and real face embeddings.
+
+
+## E007 — DBSCAN min_samples Sensitivity
+
+### Objective
+Evaluate how DBSCAN's min_samples parameter affects clustering
+performance under different levels of synthetic embedding noise.
+
+### Experimental configuration
+- Synthetic identities: 3
+- Samples per identity: 20
+- Embedding dimensions: 128
+- Trials per condition: 30
+- Noise levels: 0.05, 0.10, 0.15
+- min_samples: 1, 2, 3, 4, 5
+- eps: 0.4
+- Distance metric: cosine
+- Embeddings: L2 normalized
+- Total trials: 450
+
+### Results
+
+All 15 parameter combinations produced:
+- Mean ARI: 1.0000
+- Standard deviation of ARI: 0.0000
+- Mean clusters: 3
+- Mean noise fraction: 0%
+- Perfect recovery: 100%
+
+### Interpretation
+Changing min_samples from 1 to 5 did not affect clustering
+performance under the tested synthetic conditions.
+
+The three synthetic identity groups remained sufficiently
+separated for all tested parameter settings.
+
+### Limitations
+- Synthetic embeddings were used, not actual FaceNet embeddings.
+- Only three identity groups were simulated.
+- The experiment did not include difficult boundary samples,
+  overlapping identities, or realistic face-image variations.
+- Results cannot establish that min_samples has no effect
+  on real-world face clustering.
+
+### Conclusion
+Under this controlled synthetic setup, DBSCAN achieved perfect
+clustering for every tested min_samples value. More challenging
+embedding distributions are required to evaluate the parameter's
+practical influence.
