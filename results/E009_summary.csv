@@ -1,0 +1,4 @@
+experiment,dataset,identities,selected_images,detected_faces,detection_coverage,embedding_dimensions,algorithm,eps,min_samples,clusters,ARI,pairwise_precision,pairwise_recall,pairwise_F1,false_merges,false_splits
+E009,LFW,20,400,396,0.99,512,DBSCAN,0.4,1.0,21,0.997457,1.0,0.9952,0.9976,0,36
+E009,LFW,20,400,396,0.99,512,K-Means,,,20,1.0,1.0,1.0,1.0,0,0
+E009,LFW,20,400,396,0.99,512,Agglomerative,,,20,1.0,1.0,1.0,1.0,0,0
