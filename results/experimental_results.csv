@@ -76,92 +76,92 @@ E007,"noise=0.15, min_samples=2",0.15,3.0,1.0
 E007,"noise=0.15, min_samples=3",0.15,3.0,1.0
 E007,"noise=0.15, min_samples=4",0.15,3.0,1.0
 E007,"noise=0.15, min_samples=5",0.15,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=0",2.0,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.3, seed=0",2.0,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.4, seed=0",2.0,3.0,0.9244048823251736
 E008,"method=DBSCAN eps=0.5, seed=0",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=0",2.0,3.0,1.0
 E008,"method=K-Means, seed=0",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=0",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=1",2.0,2.0,0.002544991819669151
-E008,"method=DBSCAN eps=0.4, seed=1",2.0,3.0,0.9486647480088347
+E008,"method=DBSCAN eps=0.3, seed=1",2.0,2.0,0.0025449918196691
+E008,"method=DBSCAN eps=0.4, seed=1",2.0,3.0,0.9486647480088348
 E008,"method=DBSCAN eps=0.5, seed=1",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=1",2.0,3.0,1.0
 E008,"method=K-Means, seed=1",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=1",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=2",2.0,3.0,0.017804154302670624
-E008,"method=DBSCAN eps=0.4, seed=2",2.0,3.0,0.9025411264227367
+E008,"method=DBSCAN eps=0.3, seed=2",2.0,3.0,0.0178041543026706
+E008,"method=DBSCAN eps=0.4, seed=2",2.0,3.0,0.9025411264227368
 E008,"method=DBSCAN eps=0.5, seed=2",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=2",2.0,3.0,1.0
 E008,"method=K-Means, seed=2",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=2",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=3",2.0,4.0,0.024989923417976623
+E008,"method=DBSCAN eps=0.3, seed=3",2.0,4.0,0.0249899234179766
 E008,"method=DBSCAN eps=0.4, seed=3",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.5, seed=3",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=3",2.0,3.0,1.0
 E008,"method=K-Means, seed=3",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=3",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=4",2.0,4.0,0.016520460590441263
-E008,"method=DBSCAN eps=0.4, seed=4",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=4",2.0,4.0,0.0165204605904412
+E008,"method=DBSCAN eps=0.4, seed=4",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=4",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=4",2.0,3.0,1.0
 E008,"method=K-Means, seed=4",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=4",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=5",2.0,3.0,0.010594673942527085
-E008,"method=DBSCAN eps=0.4, seed=5",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=5",2.0,3.0,0.010594673942527
+E008,"method=DBSCAN eps=0.4, seed=5",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=5",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=5",2.0,3.0,1.0
 E008,"method=K-Means, seed=5",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=5",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=6",2.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.4, seed=6",2.0,3.0,0.9486647480088347
+E008,"method=DBSCAN eps=0.3, seed=6",2.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.4, seed=6",2.0,3.0,0.9486647480088348
 E008,"method=DBSCAN eps=0.5, seed=6",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=6",2.0,3.0,1.0
 E008,"method=K-Means, seed=6",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=6",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=7",2.0,2.0,0.0063483258601827455
-E008,"method=DBSCAN eps=0.4, seed=7",2.0,3.0,0.9486647480088347
+E008,"method=DBSCAN eps=0.3, seed=7",2.0,2.0,0.0063483258601827
+E008,"method=DBSCAN eps=0.4, seed=7",2.0,3.0,0.9486647480088348
 E008,"method=DBSCAN eps=0.5, seed=7",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=7",2.0,3.0,1.0
 E008,"method=K-Means, seed=7",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=7",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=8",2.0,4.0,0.01858349577647823
-E008,"method=DBSCAN eps=0.4, seed=8",2.0,3.0,0.9203886115234111
+E008,"method=DBSCAN eps=0.3, seed=8",2.0,4.0,0.0185834957764782
+E008,"method=DBSCAN eps=0.4, seed=8",2.0,3.0,0.9203886115234112
 E008,"method=DBSCAN eps=0.5, seed=8",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=8",2.0,3.0,1.0
 E008,"method=K-Means, seed=8",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=8",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=9",2.0,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.3, seed=9",2.0,2.0,0.0025449918196691
 E008,"method=DBSCAN eps=0.4, seed=9",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.5, seed=9",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=9",2.0,3.0,1.0
 E008,"method=K-Means, seed=9",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=9",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=10",2.0,5.0,0.020248661775520326
+E008,"method=DBSCAN eps=0.3, seed=10",2.0,5.0,0.0202486617755203
 E008,"method=DBSCAN eps=0.4, seed=10",2.0,3.0,0.8668171557562077
 E008,"method=DBSCAN eps=0.5, seed=10",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=10",2.0,3.0,1.0
 E008,"method=K-Means, seed=10",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=10",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=11",2.0,4.0,0.01091617933723197
+E008,"method=DBSCAN eps=0.3, seed=11",2.0,4.0,0.0109161793372319
 E008,"method=DBSCAN eps=0.4, seed=11",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.5, seed=11",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=11",2.0,3.0,1.0
 E008,"method=K-Means, seed=11",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=11",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=12",2.0,3.0,0.0077811244979919675
-E008,"method=DBSCAN eps=0.4, seed=12",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=12",2.0,3.0,0.0077811244979919
+E008,"method=DBSCAN eps=0.4, seed=12",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=12",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=12",2.0,3.0,1.0
 E008,"method=K-Means, seed=12",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=12",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=13",2.0,3.0,0.022459146747156093
-E008,"method=DBSCAN eps=0.4, seed=13",2.0,3.0,0.9486647480088347
+E008,"method=DBSCAN eps=0.3, seed=13",2.0,3.0,0.022459146747156
+E008,"method=DBSCAN eps=0.4, seed=13",2.0,3.0,0.9486647480088348
 E008,"method=DBSCAN eps=0.5, seed=13",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=13",2.0,3.0,1.0
 E008,"method=K-Means, seed=13",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=13",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=14",2.0,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=14",2.0,3.0,0.9486647480088347
+E008,"method=DBSCAN eps=0.4, seed=14",2.0,3.0,0.9486647480088348
 E008,"method=DBSCAN eps=0.5, seed=14",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=14",2.0,3.0,1.0
 E008,"method=K-Means, seed=14",2.0,3.0,1.0
@@ -172,44 +172,44 @@ E008,"method=DBSCAN eps=0.5, seed=15",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=15",2.0,3.0,1.0
 E008,"method=K-Means, seed=15",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=15",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=16",2.0,2.0,0.012784357962022937
-E008,"method=DBSCAN eps=0.4, seed=16",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=16",2.0,2.0,0.0127843579620229
+E008,"method=DBSCAN eps=0.4, seed=16",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=16",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=16",2.0,3.0,1.0
 E008,"method=K-Means, seed=16",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=16",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=17",2.0,3.0,0.010594673942527085
-E008,"method=DBSCAN eps=0.4, seed=17",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=17",2.0,3.0,0.010594673942527
+E008,"method=DBSCAN eps=0.4, seed=17",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=17",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=17",2.0,3.0,1.0
 E008,"method=K-Means, seed=17",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=17",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=18",2.0,3.0,0.016618032543647066
-E008,"method=DBSCAN eps=0.4, seed=18",2.0,3.0,0.9146782357194505
+E008,"method=DBSCAN eps=0.3, seed=18",2.0,3.0,0.016618032543647
+E008,"method=DBSCAN eps=0.4, seed=18",2.0,3.0,0.9146782357194504
 E008,"method=DBSCAN eps=0.5, seed=18",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=18",2.0,3.0,1.0
 E008,"method=K-Means, seed=18",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=18",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=19",2.0,1.0,0.007141900638307369
+E008,"method=DBSCAN eps=0.3, seed=19",2.0,1.0,0.0071419006383073
 E008,"method=DBSCAN eps=0.4, seed=19",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.5, seed=19",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=19",2.0,3.0,1.0
 E008,"method=K-Means, seed=19",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=19",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=20",2.0,4.0,0.016520460590441263
+E008,"method=DBSCAN eps=0.3, seed=20",2.0,4.0,0.0165204605904412
 E008,"method=DBSCAN eps=0.4, seed=20",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.5, seed=20",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=20",2.0,3.0,1.0
 E008,"method=K-Means, seed=20",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=20",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=21",2.0,2.0,0.002544991819669151
-E008,"method=DBSCAN eps=0.4, seed=21",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=21",2.0,2.0,0.0025449918196691
+E008,"method=DBSCAN eps=0.4, seed=21",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=21",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=21",2.0,3.0,1.0
 E008,"method=K-Means, seed=21",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=21",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=22",2.0,1.0,0.007141900638307369
-E008,"method=DBSCAN eps=0.4, seed=22",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=22",2.0,1.0,0.0071419006383073
+E008,"method=DBSCAN eps=0.4, seed=22",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=22",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=22",2.0,3.0,1.0
 E008,"method=K-Means, seed=22",2.0,3.0,1.0
@@ -220,74 +220,74 @@ E008,"method=DBSCAN eps=0.5, seed=23",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=23",2.0,3.0,1.0
 E008,"method=K-Means, seed=23",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=23",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=24",2.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.4, seed=24",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=24",2.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.4, seed=24",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=24",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=24",2.0,3.0,1.0
 E008,"method=K-Means, seed=24",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=24",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=25",2.0,2.0,0.002544991819669151
-E008,"method=DBSCAN eps=0.4, seed=25",2.0,3.0,0.9025411264227367
+E008,"method=DBSCAN eps=0.3, seed=25",2.0,2.0,0.0025449918196691
+E008,"method=DBSCAN eps=0.4, seed=25",2.0,3.0,0.9025411264227368
 E008,"method=DBSCAN eps=0.5, seed=25",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=25",2.0,3.0,1.0
 E008,"method=K-Means, seed=25",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=25",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=26",2.0,4.0,0.023654721704215176
-E008,"method=DBSCAN eps=0.4, seed=26",2.0,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.3, seed=26",2.0,4.0,0.0236547217042151
+E008,"method=DBSCAN eps=0.4, seed=26",2.0,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.5, seed=26",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=26",2.0,3.0,1.0
 E008,"method=K-Means, seed=26",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=26",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=27",2.0,3.0,0.02177678792378124
+E008,"method=DBSCAN eps=0.3, seed=27",2.0,3.0,0.0217767879237812
 E008,"method=DBSCAN eps=0.4, seed=27",2.0,3.0,0.9244048823251736
 E008,"method=DBSCAN eps=0.5, seed=27",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=27",2.0,3.0,1.0
 E008,"method=K-Means, seed=27",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=27",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=28",2.0,4.0,0.012775116295216275
-E008,"method=DBSCAN eps=0.4, seed=28",2.0,3.0,0.9486647480088347
+E008,"method=DBSCAN eps=0.3, seed=28",2.0,4.0,0.0127751162952162
+E008,"method=DBSCAN eps=0.4, seed=28",2.0,3.0,0.9486647480088348
 E008,"method=DBSCAN eps=0.5, seed=28",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=28",2.0,3.0,1.0
 E008,"method=K-Means, seed=28",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=28",2.0,3.0,1.0
-E008,"method=DBSCAN eps=0.3, seed=29",2.0,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.3, seed=29",2.0,2.0,0.0025449918196691
 E008,"method=DBSCAN eps=0.4, seed=29",2.0,3.0,0.8944304772258839
 E008,"method=DBSCAN eps=0.5, seed=29",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.6, seed=29",2.0,3.0,1.0
 E008,"method=K-Means, seed=29",2.0,3.0,1.0
 E008,"method=Agglomerative, seed=29",2.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=0",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=0",1.5,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.4, seed=0",1.5,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.5, seed=0",1.5,4.0,0.7402227402227403
 E008,"method=DBSCAN eps=0.6, seed=0",1.5,3.0,1.0
 E008,"method=K-Means, seed=0",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=0",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=1",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=1",1.5,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.4, seed=1",1.5,2.0,0.0025449918196691
 E008,"method=DBSCAN eps=0.5, seed=1",1.5,3.0,0.8750085423358163
 E008,"method=DBSCAN eps=0.6, seed=1",1.5,3.0,1.0
 E008,"method=K-Means, seed=1",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=1",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=2",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=2",1.5,2.0,0.012784357962022937
+E008,"method=DBSCAN eps=0.4, seed=2",1.5,2.0,0.0127843579620229
 E008,"method=DBSCAN eps=0.5, seed=2",1.5,3.0,0.8831842698163447
 E008,"method=DBSCAN eps=0.6, seed=2",1.5,3.0,1.0
 E008,"method=K-Means, seed=2",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=2",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=3",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=3",1.5,2.0,0.012784357962022937
+E008,"method=DBSCAN eps=0.4, seed=3",1.5,2.0,0.0127843579620229
 E008,"method=DBSCAN eps=0.5, seed=3",1.5,3.0,0.8944304772258839
 E008,"method=DBSCAN eps=0.6, seed=3",1.5,3.0,1.0
 E008,"method=K-Means, seed=3",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=3",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=4",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=4",1.5,3.0,0.0077811244979919675
+E008,"method=DBSCAN eps=0.4, seed=4",1.5,3.0,0.0077811244979919
 E008,"method=DBSCAN eps=0.5, seed=4",1.5,3.0,0.8274972949328913
 E008,"method=DBSCAN eps=0.6, seed=4",1.5,3.0,1.0
 E008,"method=K-Means, seed=4",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=4",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=5",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=5",1.5,3.0,0.010594673942527085
+E008,"method=DBSCAN eps=0.4, seed=5",1.5,3.0,0.010594673942527
 E008,"method=DBSCAN eps=0.5, seed=5",1.5,4.0,0.8137418755803157
 E008,"method=DBSCAN eps=0.6, seed=5",1.5,3.0,1.0
 E008,"method=K-Means, seed=5",1.5,3.0,1.0
@@ -299,31 +299,31 @@ E008,"method=DBSCAN eps=0.6, seed=6",1.5,3.0,1.0
 E008,"method=K-Means, seed=6",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=6",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=7",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=7",1.5,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.4, seed=7",1.5,2.0,0.0025449918196691
 E008,"method=DBSCAN eps=0.5, seed=7",1.5,3.0,0.7867667500695024
 E008,"method=DBSCAN eps=0.6, seed=7",1.5,3.0,1.0
 E008,"method=K-Means, seed=7",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=7",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=8",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=8",1.5,3.0,0.022590361445783132
+E008,"method=DBSCAN eps=0.4, seed=8",1.5,3.0,0.0225903614457831
 E008,"method=DBSCAN eps=0.5, seed=8",1.5,3.0,0.7909690864883641
 E008,"method=DBSCAN eps=0.6, seed=8",1.5,3.0,1.0
 E008,"method=K-Means, seed=8",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=8",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=9",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=9",1.5,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.4, seed=9",1.5,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.5, seed=9",1.5,4.0,0.7666128314959155
 E008,"method=DBSCAN eps=0.6, seed=9",1.5,3.0,1.0
 E008,"method=K-Means, seed=9",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=9",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=10",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=10",1.5,4.0,0.003248862897985705
+E008,"method=DBSCAN eps=0.4, seed=10",1.5,4.0,0.0032488628979857
 E008,"method=DBSCAN eps=0.5, seed=10",1.5,3.0,0.6803630479138817
 E008,"method=DBSCAN eps=0.6, seed=10",1.5,3.0,1.0
 E008,"method=K-Means, seed=10",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=10",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=11",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=11",1.5,3.0,0.0077811244979919675
+E008,"method=DBSCAN eps=0.4, seed=11",1.5,3.0,0.0077811244979919
 E008,"method=DBSCAN eps=0.5, seed=11",1.5,3.0,0.8035516093229744
 E008,"method=DBSCAN eps=0.6, seed=11",1.5,3.0,1.0
 E008,"method=K-Means, seed=11",1.5,3.0,1.0
@@ -335,7 +335,7 @@ E008,"method=DBSCAN eps=0.6, seed=12",1.5,3.0,1.0
 E008,"method=K-Means, seed=12",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=12",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=13",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=13",1.5,2.0,0.017257584862632708
+E008,"method=DBSCAN eps=0.4, seed=13",1.5,2.0,0.0172575848626327
 E008,"method=DBSCAN eps=0.5, seed=13",1.5,3.0,0.714415994387934
 E008,"method=DBSCAN eps=0.6, seed=13",1.5,3.0,1.0
 E008,"method=K-Means, seed=13",1.5,3.0,1.0
@@ -353,43 +353,43 @@ E008,"method=DBSCAN eps=0.6, seed=15",1.5,3.0,1.0
 E008,"method=K-Means, seed=15",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=15",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=16",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=16",1.5,3.0,0.0077811244979919675
+E008,"method=DBSCAN eps=0.4, seed=16",1.5,3.0,0.0077811244979919
 E008,"method=DBSCAN eps=0.5, seed=16",1.5,4.0,0.7518270473504876
 E008,"method=DBSCAN eps=0.6, seed=16",1.5,3.0,1.0
 E008,"method=K-Means, seed=16",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=16",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=17",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=17",1.5,2.0,0.009695206932072957
+E008,"method=DBSCAN eps=0.4, seed=17",1.5,2.0,0.0096952069320729
 E008,"method=DBSCAN eps=0.5, seed=17",1.5,3.0,0.8709148092438124
 E008,"method=DBSCAN eps=0.6, seed=17",1.5,3.0,1.0
 E008,"method=K-Means, seed=17",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=17",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=18",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=18",1.5,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.4, seed=18",1.5,2.0,0.0025449918196691
 E008,"method=DBSCAN eps=0.5, seed=18",1.5,4.0,0.6861997552480467
 E008,"method=DBSCAN eps=0.6, seed=18",1.5,3.0,1.0
 E008,"method=K-Means, seed=18",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=18",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=19",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=19",1.5,1.0,0.007141900638307369
+E008,"method=DBSCAN eps=0.4, seed=19",1.5,1.0,0.0071419006383073
 E008,"method=DBSCAN eps=0.5, seed=19",1.5,3.0,0.8750085423358163
 E008,"method=DBSCAN eps=0.6, seed=19",1.5,3.0,1.0
 E008,"method=K-Means, seed=19",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=19",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=20",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=20",1.5,2.0,0.002544991819669151
-E008,"method=DBSCAN eps=0.5, seed=20",1.5,3.0,0.9751996637242539
+E008,"method=DBSCAN eps=0.4, seed=20",1.5,2.0,0.0025449918196691
+E008,"method=DBSCAN eps=0.5, seed=20",1.5,3.0,0.975199663724254
 E008,"method=DBSCAN eps=0.6, seed=20",1.5,3.0,1.0
 E008,"method=K-Means, seed=20",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=20",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=21",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=21",1.5,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.4, seed=21",1.5,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.5, seed=21",1.5,3.0,0.8499553233899237
 E008,"method=DBSCAN eps=0.6, seed=21",1.5,3.0,1.0
 E008,"method=K-Means, seed=21",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=21",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=22",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=22",1.5,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.4, seed=22",1.5,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.5, seed=22",1.5,3.0,0.7825603226479383
 E008,"method=DBSCAN eps=0.6, seed=22",1.5,3.0,1.0
 E008,"method=K-Means, seed=22",1.5,3.0,1.0
@@ -401,37 +401,37 @@ E008,"method=DBSCAN eps=0.6, seed=23",1.5,3.0,1.0
 E008,"method=K-Means, seed=23",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=23",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=24",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=24",1.5,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.4, seed=24",1.5,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.5, seed=24",1.5,3.0,0.8375550660792952
 E008,"method=DBSCAN eps=0.6, seed=24",1.5,3.0,1.0
 E008,"method=K-Means, seed=24",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=24",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=25",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=25",1.5,2.0,0.002544991819669151
-E008,"method=DBSCAN eps=0.5, seed=25",1.5,3.0,0.46765055606071204
+E008,"method=DBSCAN eps=0.4, seed=25",1.5,2.0,0.0025449918196691
+E008,"method=DBSCAN eps=0.5, seed=25",1.5,3.0,0.467650556060712
 E008,"method=DBSCAN eps=0.6, seed=25",1.5,3.0,1.0
 E008,"method=K-Means, seed=25",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=25",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=26",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=26",1.5,3.0,0.014360250825714422
+E008,"method=DBSCAN eps=0.4, seed=26",1.5,3.0,0.0143602508257144
 E008,"method=DBSCAN eps=0.5, seed=26",1.5,3.0,0.8668171557562077
 E008,"method=DBSCAN eps=0.6, seed=26",1.5,3.0,1.0
 E008,"method=K-Means, seed=26",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=26",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=27",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=27",1.5,3.0,0.0077811244979919675
+E008,"method=DBSCAN eps=0.4, seed=27",1.5,3.0,0.0077811244979919
 E008,"method=DBSCAN eps=0.5, seed=27",1.5,4.0,0.7377037612024557
 E008,"method=DBSCAN eps=0.6, seed=27",1.5,3.0,1.0
 E008,"method=K-Means, seed=27",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=27",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=28",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=28",1.5,4.0,0.00581287905515515
+E008,"method=DBSCAN eps=0.4, seed=28",1.5,4.0,0.0058128790551551
 E008,"method=DBSCAN eps=0.5, seed=28",1.5,3.0,0.7569982547993019
 E008,"method=DBSCAN eps=0.6, seed=28",1.5,3.0,1.0
 E008,"method=K-Means, seed=28",1.5,3.0,1.0
 E008,"method=Agglomerative, seed=28",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=29",1.5,0.0,0.0
-E008,"method=DBSCAN eps=0.4, seed=29",1.5,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.4, seed=29",1.5,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.5, seed=29",1.5,3.0,0.8668171557562077
 E008,"method=DBSCAN eps=0.6, seed=29",1.5,3.0,1.0
 E008,"method=K-Means, seed=29",1.5,3.0,1.0
@@ -439,49 +439,49 @@ E008,"method=Agglomerative, seed=29",1.5,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=0",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=0",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=0",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=0",1.0,8.0,0.11011126002510264
+E008,"method=DBSCAN eps=0.6, seed=0",1.0,8.0,0.1101112600251026
 E008,"method=K-Means, seed=0",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=0",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=1",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=1",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=1",1.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.6, seed=1",1.0,6.0,0.06243326424219584
+E008,"method=DBSCAN eps=0.5, seed=1",1.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.6, seed=1",1.0,6.0,0.0624332642421958
 E008,"method=K-Means, seed=1",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=1",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=2",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=2",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=2",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=2",1.0,4.0,0.21648264135511505
+E008,"method=DBSCAN eps=0.6, seed=2",1.0,4.0,0.216482641355115
 E008,"method=K-Means, seed=2",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=2",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=3",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=3",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=3",1.0,1.0,0.007141900638307369
-E008,"method=DBSCAN eps=0.6, seed=3",1.0,6.0,0.10251068723824404
+E008,"method=DBSCAN eps=0.5, seed=3",1.0,1.0,0.0071419006383073
+E008,"method=DBSCAN eps=0.6, seed=3",1.0,6.0,0.102510687238244
 E008,"method=K-Means, seed=3",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=3",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=4",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=4",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=4",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=4",1.0,6.0,0.12966128521684078
+E008,"method=DBSCAN eps=0.6, seed=4",1.0,6.0,0.1296612852168407
 E008,"method=K-Means, seed=4",1.0,3.0,1.0
-E008,"method=Agglomerative, seed=4",1.0,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=4",1.0,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=5",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=5",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=5",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=5",1.0,8.0,0.026826173645096974
+E008,"method=DBSCAN eps=0.6, seed=5",1.0,8.0,0.0268261736450969
 E008,"method=K-Means, seed=5",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=5",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=6",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=6",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=6",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=6",1.0,8.0,0.05845953427780492
+E008,"method=DBSCAN eps=0.6, seed=6",1.0,8.0,0.0584595342778049
 E008,"method=K-Means, seed=6",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=6",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=7",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=7",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=7",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=7",1.0,4.0,0.14524836887415837
+E008,"method=DBSCAN eps=0.6, seed=7",1.0,4.0,0.1452483688741583
 E008,"method=K-Means, seed=7",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=7",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=8",1.0,0.0,0.0
@@ -493,67 +493,67 @@ E008,"method=Agglomerative, seed=8",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=9",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=9",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=9",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=9",1.0,8.0,0.044245647969052226
+E008,"method=DBSCAN eps=0.6, seed=9",1.0,8.0,0.0442456479690522
 E008,"method=K-Means, seed=9",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=9",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=10",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=10",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=10",1.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.6, seed=10",1.0,4.0,0.14882876032359588
+E008,"method=DBSCAN eps=0.5, seed=10",1.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.6, seed=10",1.0,4.0,0.1488287603235958
 E008,"method=K-Means, seed=10",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=10",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=11",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=11",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=11",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=11",1.0,4.0,0.11766332799936782
+E008,"method=DBSCAN eps=0.6, seed=11",1.0,4.0,0.1176633279993678
 E008,"method=K-Means, seed=11",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=11",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=12",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=12",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=12",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=12",1.0,5.0,0.12963328291795445
+E008,"method=DBSCAN eps=0.6, seed=12",1.0,5.0,0.1296332829179544
 E008,"method=K-Means, seed=12",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=12",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=13",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=13",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=13",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=13",1.0,5.0,0.09785932721712538
+E008,"method=DBSCAN eps=0.6, seed=13",1.0,5.0,0.0978593272171253
 E008,"method=K-Means, seed=13",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=13",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=14",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=14",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=14",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=14",1.0,8.0,0.03829299258713192
+E008,"method=DBSCAN eps=0.6, seed=14",1.0,8.0,0.0382929925871319
 E008,"method=K-Means, seed=14",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=14",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=15",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=15",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=15",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=15",1.0,7.0,0.012706336150660844
+E008,"method=DBSCAN eps=0.6, seed=15",1.0,7.0,0.0127063361506608
 E008,"method=K-Means, seed=15",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=15",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=16",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=16",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=16",1.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.6, seed=16",1.0,4.0,0.10018948801442316
+E008,"method=DBSCAN eps=0.5, seed=16",1.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.6, seed=16",1.0,4.0,0.1001894880144231
 E008,"method=K-Means, seed=16",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=16",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=17",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=17",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=17",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=17",1.0,8.0,0.13550097683505444
+E008,"method=DBSCAN eps=0.6, seed=17",1.0,8.0,0.1355009768350544
 E008,"method=K-Means, seed=17",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=17",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=18",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=18",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=18",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=18",1.0,5.0,0.039308514453769455
+E008,"method=DBSCAN eps=0.6, seed=18",1.0,5.0,0.0393085144537694
 E008,"method=K-Means, seed=18",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=18",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=19",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=19",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=19",1.0,1.0,0.007141900638307369
-E008,"method=DBSCAN eps=0.6, seed=19",1.0,7.0,0.08041912246234446
+E008,"method=DBSCAN eps=0.5, seed=19",1.0,1.0,0.0071419006383073
+E008,"method=DBSCAN eps=0.6, seed=19",1.0,7.0,0.0804191224623444
 E008,"method=K-Means, seed=19",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=19",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=20",1.0,0.0,0.0
@@ -565,55 +565,55 @@ E008,"method=Agglomerative, seed=20",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=21",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=21",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=21",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=21",1.0,9.0,0.08852538954274441
+E008,"method=DBSCAN eps=0.6, seed=21",1.0,9.0,0.0885253895427444
 E008,"method=K-Means, seed=21",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=21",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=22",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=22",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=22",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=22",1.0,5.0,0.03919092179038215
+E008,"method=DBSCAN eps=0.6, seed=22",1.0,5.0,0.0391909217903821
 E008,"method=K-Means, seed=22",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=22",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=23",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=23",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=23",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=23",1.0,8.0,0.06325256270911919
+E008,"method=DBSCAN eps=0.6, seed=23",1.0,8.0,0.0632525627091191
 E008,"method=K-Means, seed=23",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=23",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=24",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=24",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=24",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=24",1.0,7.0,0.11944293231718381
+E008,"method=DBSCAN eps=0.6, seed=24",1.0,7.0,0.1194429323171838
 E008,"method=K-Means, seed=24",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=24",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=25",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=25",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=25",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=25",1.0,5.0,0.10973936899862825
+E008,"method=DBSCAN eps=0.6, seed=25",1.0,5.0,0.1097393689986282
 E008,"method=K-Means, seed=25",1.0,3.0,1.0
-E008,"method=Agglomerative, seed=25",1.0,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=25",1.0,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=26",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=26",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=26",1.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.6, seed=26",1.0,4.0,0.14492753623188406
+E008,"method=DBSCAN eps=0.5, seed=26",1.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.6, seed=26",1.0,4.0,0.144927536231884
 E008,"method=K-Means, seed=26",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=26",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=27",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=27",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=27",1.0,1.0,0.0023404130829091335
-E008,"method=DBSCAN eps=0.6, seed=27",1.0,7.0,0.08074008213726237
+E008,"method=DBSCAN eps=0.5, seed=27",1.0,1.0,0.0023404130829091
+E008,"method=DBSCAN eps=0.6, seed=27",1.0,7.0,0.0807400821372623
 E008,"method=K-Means, seed=27",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=27",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=28",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=28",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.5, seed=28",1.0,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.5, seed=28",1.0,1.0,0.0023404130829091
 E008,"method=DBSCAN eps=0.6, seed=28",1.0,4.0,0.1665256168218215
 E008,"method=K-Means, seed=28",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=28",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=29",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=29",1.0,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=29",1.0,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=29",1.0,7.0,0.07356864803394131
+E008,"method=DBSCAN eps=0.6, seed=29",1.0,7.0,0.0735686480339413
 E008,"method=K-Means, seed=29",1.0,3.0,1.0
 E008,"method=Agglomerative, seed=29",1.0,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=0",0.75,0.0,0.0
@@ -625,8 +625,8 @@ E008,"method=Agglomerative, seed=0",0.75,3.0,0.9004186668420245
 E008,"method=DBSCAN eps=0.3, seed=1",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=1",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=1",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=1",0.75,1.0,0.0023404130829091335
-E008,"method=K-Means, seed=1",0.75,3.0,0.9495627013875189
+E008,"method=DBSCAN eps=0.6, seed=1",0.75,1.0,0.0023404130829091
+E008,"method=K-Means, seed=1",0.75,3.0,0.9495627013875187
 E008,"method=Agglomerative, seed=1",0.75,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=2",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=2",0.75,0.0,0.0
@@ -637,7 +637,7 @@ E008,"method=Agglomerative, seed=2",0.75,3.0,0.9004186668420245
 E008,"method=DBSCAN eps=0.3, seed=3",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=3",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=3",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=3",0.75,1.0,0.007141900638307369
+E008,"method=DBSCAN eps=0.6, seed=3",0.75,1.0,0.0071419006383073
 E008,"method=K-Means, seed=3",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=3",0.75,3.0,0.9004186668420245
 E008,"method=DBSCAN eps=0.3, seed=4",0.75,0.0,0.0
@@ -649,7 +649,7 @@ E008,"method=Agglomerative, seed=4",0.75,3.0,0.8512746322965301
 E008,"method=DBSCAN eps=0.3, seed=5",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=5",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=5",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=5",0.75,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.6, seed=5",0.75,2.0,0.0025449918196691
 E008,"method=K-Means, seed=5",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=5",0.75,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=6",0.75,0.0,0.0
@@ -657,7 +657,7 @@ E008,"method=DBSCAN eps=0.4, seed=6",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=6",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.6, seed=6",0.75,0.0,0.0
 E008,"method=K-Means, seed=6",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=6",0.75,3.0,0.9018474739514929
+E008,"method=Agglomerative, seed=6",0.75,3.0,0.9018474739514928
 E008,"method=DBSCAN eps=0.3, seed=7",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=7",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=7",0.75,0.0,0.0
@@ -667,37 +667,37 @@ E008,"method=Agglomerative, seed=7",0.75,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=8",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=8",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=8",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=8",0.75,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.6, seed=8",0.75,1.0,0.0023404130829091
 E008,"method=K-Means, seed=8",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=8",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=8",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=9",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=9",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=9",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=9",0.75,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.6, seed=9",0.75,1.0,0.0023404130829091
 E008,"method=K-Means, seed=9",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=9",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=9",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=10",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=10",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=10",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=10",0.75,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.6, seed=10",0.75,2.0,0.0025449918196691
 E008,"method=K-Means, seed=10",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=10",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=10",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=11",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=11",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=11",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.6, seed=11",0.75,0.0,0.0
 E008,"method=K-Means, seed=11",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=11",0.75,3.0,0.9018474739514929
+E008,"method=Agglomerative, seed=11",0.75,3.0,0.9018474739514928
 E008,"method=DBSCAN eps=0.3, seed=12",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=12",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=12",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.6, seed=12",0.75,0.0,0.0
 E008,"method=K-Means, seed=12",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=12",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=12",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=13",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=13",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=13",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=13",0.75,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.6, seed=13",0.75,1.0,0.0023404130829091
 E008,"method=K-Means, seed=13",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=13",0.75,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=14",0.75,0.0,0.0
@@ -715,31 +715,31 @@ E008,"method=Agglomerative, seed=15",0.75,3.0,0.900510259947879
 E008,"method=DBSCAN eps=0.3, seed=16",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=16",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=16",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=16",0.75,2.0,0.009695206932072957
+E008,"method=DBSCAN eps=0.6, seed=16",0.75,2.0,0.0096952069320729
 E008,"method=K-Means, seed=16",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=16",0.75,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=17",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=17",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=17",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=17",0.75,2.0,0.009695206932072957
+E008,"method=DBSCAN eps=0.6, seed=17",0.75,2.0,0.0096952069320729
 E008,"method=K-Means, seed=17",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=17",0.75,3.0,0.8564476885644768
 E008,"method=DBSCAN eps=0.3, seed=18",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=18",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=18",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=18",0.75,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.6, seed=18",0.75,2.0,0.0025449918196691
 E008,"method=K-Means, seed=18",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=18",0.75,3.0,0.9004186668420245
 E008,"method=DBSCAN eps=0.3, seed=19",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=19",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=19",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=19",0.75,1.0,0.007141900638307369
+E008,"method=DBSCAN eps=0.6, seed=19",0.75,1.0,0.0071419006383073
 E008,"method=K-Means, seed=19",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=19",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=19",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=20",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=20",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=20",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=20",0.75,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.6, seed=20",0.75,2.0,0.0025449918196691
 E008,"method=K-Means, seed=20",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=20",0.75,3.0,1.0
 E008,"method=DBSCAN eps=0.3, seed=21",0.75,0.0,0.0
@@ -747,11 +747,11 @@ E008,"method=DBSCAN eps=0.4, seed=21",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=21",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.6, seed=21",0.75,0.0,0.0
 E008,"method=K-Means, seed=21",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=21",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=21",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=22",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=22",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=22",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=22",0.75,2.0,0.002544991819669151
+E008,"method=DBSCAN eps=0.6, seed=22",0.75,2.0,0.0025449918196691
 E008,"method=K-Means, seed=22",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=22",0.75,3.0,0.9004186668420245
 E008,"method=DBSCAN eps=0.3, seed=23",0.75,0.0,0.0
@@ -770,29 +770,37 @@ E008,"method=DBSCAN eps=0.3, seed=25",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=25",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=25",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.6, seed=25",0.75,0.0,0.0
-E008,"method=K-Means, seed=25",0.75,3.0,0.9495627013875189
-E008,"method=Agglomerative, seed=25",0.75,3.0,0.9495627013875189
+E008,"method=K-Means, seed=25",0.75,3.0,0.9495627013875187
+E008,"method=Agglomerative, seed=25",0.75,3.0,0.9495627013875187
 E008,"method=DBSCAN eps=0.3, seed=26",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=26",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=26",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=26",0.75,2.0,0.009695206932072957
+E008,"method=DBSCAN eps=0.6, seed=26",0.75,2.0,0.0096952069320729
 E008,"method=K-Means, seed=26",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=26",0.75,3.0,0.8979261108556161
 E008,"method=DBSCAN eps=0.3, seed=27",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=27",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=27",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=27",0.75,3.0,0.00037650602409638556
+E008,"method=DBSCAN eps=0.6, seed=27",0.75,3.0,0.0003765060240963
 E008,"method=K-Means, seed=27",0.75,3.0,1.0
 E008,"method=Agglomerative, seed=27",0.75,3.0,0.8979261108556161
 E008,"method=DBSCAN eps=0.3, seed=28",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=28",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=28",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=28",0.75,3.0,0.0077811244979919675
-E008,"method=K-Means, seed=28",0.75,3.0,0.9495627013875189
+E008,"method=DBSCAN eps=0.6, seed=28",0.75,3.0,0.0077811244979919
+E008,"method=K-Means, seed=28",0.75,3.0,0.9495627013875187
 E008,"method=Agglomerative, seed=28",0.75,3.0,0.8538611604305035
 E008,"method=DBSCAN eps=0.3, seed=29",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.4, seed=29",0.75,0.0,0.0
 E008,"method=DBSCAN eps=0.5, seed=29",0.75,0.0,0.0
-E008,"method=DBSCAN eps=0.6, seed=29",0.75,1.0,0.0023404130829091335
+E008,"method=DBSCAN eps=0.6, seed=29",0.75,1.0,0.0023404130829091
 E008,"method=K-Means, seed=29",0.75,3.0,1.0
-E008,"method=Agglomerative, seed=29",0.75,3.0,0.9495627013875189
+E008,"method=Agglomerative, seed=29",0.75,3.0,0.9495627013875187
+E009,"method=DBSCAN eps=0.4 min_samples=1, LFW",396.0,21.0,0.997457
+E009,"method=K-Means n_clusters=20, LFW",396.0,20.0,1.0
+E009,"method=Agglomerative n_clusters=20, LFW",396.0,20.0,1.0
+E009,"method=DBSCAN eps=0.41 min_samples=1, LFW",396.0,20.0,0.94381
+E009,"method=DBSCAN eps=0.42 min_samples=1, LFW",396.0,18.0,0.897661
+E009,"method=DBSCAN eps=0.43 min_samples=1, LFW",396.0,18.0,0.897661
+E009,"method=DBSCAN eps=0.45 min_samples=1, LFW",396.0,16.0,0.777148
+E009,"method=DBSCAN eps=0.5 min_samples=1, LFW",396.0,11.0,0.431621
