@@ -72,3 +72,67 @@ The tested DBSCAN configuration consistently recovered all three synthetic ident
 - Additional experiments should investigate epsilon sensitivity and alternative clustering methods.
 
 **Conclusion:** E005 reproduces the sharp noise-sensitivity transition observed in E004 across 30 trials per noise level.
+
+
+## E006 — DBSCAN Parameter Sensitivity
+
+**Objective:** Investigate whether tuning DBSCAN epsilon can compensate for increasing embedding noise.
+
+**Experimental configuration:**
+- Synthetic identities: 3
+- Samples per identity: 20
+- Embedding dimensions: 128
+- Trials per condition: 30
+- Noise levels: 0.05, 0.10, 0.15
+- Epsilon values: 0.10–0.90, increments of 0.10
+- min_samples: 1
+- Distance metric: cosine
+- Random seeds: 0–29
+- Evaluation metric: Adjusted Rand Index (ARI)
+
+**Results:**
+
+| Noise | Epsilon | Mean ARI | SD ARI | Mean clusters | Perfect recovery |
+|---:|---:|---:|---:|---:|---:|
+| 0.05 | 0.10 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.05 | 0.20 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.05 | 0.30 | 0.9386 | 0.0440 | 5.4667 | 13.33% |
+| 0.05 | 0.40 | 1.0000 | 0.0000 | 3.0000 | 100.00% |
+| 0.05 | 0.50 | 1.0000 | 0.0000 | 3.0000 | 100.00% |
+| 0.05 | 0.60 | 1.0000 | 0.0000 | 3.0000 | 100.00% |
+| 0.05 | 0.70 | 1.0000 | 0.0000 | 3.0000 | 100.00% |
+| 0.05 | 0.80 | 0.6919 | 0.3446 | 2.3333 | 46.67% |
+| 0.05 | 0.90 | 0.0000 | 0.0000 | 1.0000 | 0.00% |
+| 0.10 | 0.10 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.10 | 0.20 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.10 | 0.30 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.10 | 0.40 | 0.0006 | 0.0012 | 59.7333 | 0.00% |
+| 0.10 | 0.50 | 0.2402 | 0.1212 | 34.9333 | 0.00% |
+| 0.10 | 0.60 | 0.9934 | 0.0112 | 3.2667 | 73.33% |
+| 0.10 | 0.70 | 0.9709 | 0.1109 | 2.9333 | 93.33% |
+| 0.10 | 0.80 | 0.0751 | 0.1946 | 1.1333 | 0.00% |
+| 0.10 | 0.90 | 0.0000 | 0.0000 | 1.0000 | 0.00% |
+| 0.15 | 0.10 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.15 | 0.20 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.15 | 0.30 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.15 | 0.40 | 0.0000 | 0.0000 | 60.0000 | 0.00% |
+| 0.15 | 0.50 | 0.0001 | 0.0004 | 59.9667 | 0.00% |
+| 0.15 | 0.60 | 0.0289 | 0.0182 | 52.2333 | 0.00% |
+| 0.15 | 0.70 | 0.7781 | 0.1796 | 7.5667 | 3.33% |
+| 0.15 | 0.80 | 0.0000 | 0.0000 | 1.0000 | 0.00% |
+| 0.15 | 0.90 | 0.0000 | 0.0000 | 1.0000 | 0.00% |
+
+
+**Interpretation:**
+
+- At noise 0.05, epsilon values from 0.40 to 0.70 achieved perfect recovery in all trials.
+- At noise 0.10, epsilon 0.60 achieved the highest mean ARI (0.9934), with perfect recovery in 73.33% of trials.
+- At noise 0.15, epsilon 0.70 achieved the highest mean ARI (0.7781), but perfect recovery occurred in only 3.33% of trials.
+- A single fixed epsilon did not perform consistently across all noise conditions.
+
+**Limitations:**
+- Synthetic embeddings, not real FaceNet embeddings.
+- Only one clustering algorithm and min_samples setting.
+- Parameter values were evaluated on the same simulated conditions used to generate the results; this is not an independent test of an adaptive selection method.
+
+**Conclusion:** E006 demonstrates that epsilon selection strongly influences clustering outcomes under simulated embedding noise. Further work should investigate principled parameter selection and real face embeddings.
