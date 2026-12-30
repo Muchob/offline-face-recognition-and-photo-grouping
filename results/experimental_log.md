@@ -241,3 +241,66 @@ setup. Evaluation with actual FaceNet embeddings is required.
 ### Supporting files
 - results/E008_summary.csv
 - results/experimental_results.csv
+
+
+## E009 — Real Face Recognition and Clustering on LFW
+
+**Objective:** Evaluate the existing FaceNet + DBSCAN pipeline on real face images and compare clustering methods.
+
+### Dataset and preprocessing
+- Dataset: Labeled Faces in the Wild (LFW), funneled images.
+- Selected subset: 20 identities, 20 images per identity (400 images).
+- Face detector: MTCNN.
+- Successful detections: 396/400 (99%).
+- Failed detections: 4 images, excluded from clustering.
+- Embedding model: InceptionResnetV1 pretrained on VGGFace2.
+- Embedding dimensions: 512.
+- Embeddings were L2-normalized.
+- Distance metric: cosine.
+
+### Baseline clustering
+DBSCAN (eps=0.4, min_samples=1):
+- Predicted clusters: 21.
+- ARI: 0.997457.
+- Pairwise precision: 1.0000.
+- Pairwise recall: 0.9952.
+- Pairwise F1: 0.9976.
+- False merges: 0.
+- False splits: 36.
+
+### Clustering comparison
+| Algorithm | Clusters | ARI | Pairwise F1 |
+|---|---:|---:|---:|
+| DBSCAN | 21 | 0.997457 | 0.9976 |
+| K-Means | 20 | 1.000000 | 1.0000 |
+| Agglomerative | 20 | 1.000000 | 1.0000 |
+
+**Important limitation:** K-Means and Agglomerative were supplied the true number of identities (20). These are oracle-assisted comparisons, not equivalent unknown-identity clustering tests.
+
+### DBSCAN epsilon sensitivity
+| Epsilon | Clusters | ARI |
+|---:|---:|---:|
+| 0.40 | 21 | 0.997457 |
+| 0.41 | 20 | 0.943810 |
+| 0.42 | 18 | 0.897661 |
+| 0.43 | 18 | 0.897661 |
+| 0.45 | 16 | 0.777148 |
+| 0.50 | 11 | 0.431621 |
+
+Increasing epsilon reunited the fragmented David Beckham identity, but merged other identities. The best overall ARI in this tested range was at epsilon 0.40.
+
+### Interpretation
+The baseline pipeline performed strongly on this selected LFW subset. However, epsilon sensitivity revealed a trade-off between splitting images of the same person and merging different people.
+
+This motivates investigating adaptive or locally informed clustering thresholds rather than assuming one global threshold is suitable for all identities.
+
+### Limitations
+- Only one balanced 20-identity subset was evaluated.
+- LFW images are funneled/pre-aligned; this is not an uncontrolled photo collection.
+- FaceNet was pretrained on VGGFace2 and was not fine-tuned on LFW.
+- The four failed detections were excluded.
+- K-Means and Agglomerative used the known identity count.
+- Results do not establish generalization to arbitrary personal photo collections.
+- No raw LFW images are included in the repository.
+
+**Status:** Initial real-image evaluation completed. Further validation on additional subsets and more varied images is required.
